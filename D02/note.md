@@ -5,7 +5,11 @@
 * **Concepts:** Optimisation, Implementation
 
 ## Problem Summary
-Find the three numbers that have the highest and lowest frequencies respectively.
+Calculate how far the robot moves for a fixed sequence, and calculate the largest number of moves possible by rearranging the sequence.
+
+Part 1: Find end index of first subsequence matching target string.
+
+Part 2: Find largest possible end index of first subsequence when target string's letters can be rearranged.
 
 ## Part 1
 ### Approach
