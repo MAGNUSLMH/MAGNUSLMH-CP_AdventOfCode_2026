@@ -1,4 +1,4 @@
-# Day 3: Foggy Forest
+# Day 4: Perilous Pier
 
 * **Link:** [Advent of Code 2026 - Day 4](https://adventofcode.com/2026/day/4)
 * **Language:** C++
@@ -17,7 +17,7 @@ maximum runtime would be $\sum_{i=1}^{8} i^6 \cdot 4001 (rows)$ = 1,788,302,964,
 ### Approach
 Assume that the optimal length of the repeating string is $m$.
 Then every index $m$ of the repeating string must satisfy a fixed set of characters in the target string.
-The aim is to find $m$.
+
 e.g.
 ?g?o
 Let $m = 1$, then one character must satisfy the requirements {?, g, ?, o}. Impossible.
