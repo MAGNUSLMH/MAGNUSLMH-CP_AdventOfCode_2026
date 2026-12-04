@@ -48,6 +48,8 @@ I used an extra for loop (variable $d$, loops from $1...i-2$: 2x2 matrices do no
 
 ## Notes & Complexity
 $|k|$ is the side length of the matrix.
-* **Time Complexity:** $O(|k|^3)$
-* **Space Complexity:** $O(|k|^4)$ — one extra for loop for the rotation twist.
+* **Time Complexity:**
+Part 1: $O(|k|^3)$
+Part 2: $O(|k|^4)$ — one extra for loop for the rotation twist.
+* **Space Complexity:** $O(|k|^2)$
 * **Takeaway:** Part 2 code might not be extremely straightforward due to the undocumented rotation logic. There should be comments explaining the aim of the extra for loop, as well as the seemingly random $+d$ and $-d$ terms.
