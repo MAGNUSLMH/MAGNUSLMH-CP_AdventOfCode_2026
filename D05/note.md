@@ -1,4 +1,4 @@
-# Day 4: Rhythmic Factory
+# Day 5: Rhythmic Factory
 
 * **Link:** [Advent of Code 2026 - Day 5](https://adventofcode.com/2026/day/5)
 * **Language:** C++
